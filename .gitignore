@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+
+# NOTE: .idea/ and .junie/ are intentionally NOT ignored —
+# committing them is evidence of JetBrains tool use for the hackathon.
+*.tsbuildinfo
