@@ -92,7 +92,7 @@ const RANKS: Array<[number, string]> = [
 
 /*
  * Balance (documented in README):
- * ~95 orbs spawn per 60s round. Golden 7.5% (~7/round, 1.1s life),
+ * ~95 orbs spawn per 60s round. Golden 8% (~8/round, 1.1s life),
  * decoys 9% -> 15% (~11/round), the rest sky orbs. Multiplier rises
  * every 4-hit streak (x2 at 4 ... x5 at 16) so a decent player who
  * strings a few clean flicks together actually sees x3-x5. An expired
@@ -100,7 +100,7 @@ const RANKS: Array<[number, string]> = [
  * orbs alive at once, full resets made high multipliers near-impossible.
  * Misses and decoys still reset the combo to zero.
  */
-const GOLDEN_RATE = 0.075;
+const GOLDEN_RATE = 0.08;
 const DECOY_RATE_START = 0.09;
 const DECOY_RATE_END = 0.15;
 const COMBO_PER_MULTIPLIER = 4;

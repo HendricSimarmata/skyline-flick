@@ -38,7 +38,7 @@ Kinds are coded by **shape and glyph** (● / ★ / ✕), not colour alone.
 ### Balance numbers
 
 ~95 orbs spawn per 60-second round (interval ~800 ms → ~430 ms).
-Golden orbs are 7.5% of spawns (~7 per round, 1.1 s lifetime);
+Golden orbs are 8% of spawns (~8 per round, 1.1 s lifetime);
 decoys rise from 9% to 15% (~11 per round); sky orbs live
 ~2.0 s → ~1.25 s. A decent player stringing clean flicks together
 reaches ×3–×5; ranks top out at *Skyline Sharpshooter* (10,000+).
