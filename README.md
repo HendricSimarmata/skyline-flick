@@ -9,6 +9,8 @@ exactly what an event booth queue needs.
 
 ![Built with React + TypeScript + Canvas](https://img.shields.io/badge/React-TypeScript%20%2B%20Canvas-2e6fb7)
 
+**▶ Play it now: https://hendricsimarmata.github.io/skyline-flick/**
+
 ## How to play
 
 | Orb | What it does |
